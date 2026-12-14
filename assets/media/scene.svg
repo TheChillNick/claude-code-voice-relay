@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+    <defs>
+      <linearGradient id="metal" ><stop offset="0" stop-color="#8b87ff"/><stop offset="0.125" stop-color="#343469"/><stop offset="0.25" stop-color="#babefc"/><stop offset="0.375" stop-color="#f4f4ff"/><stop offset="0.5" stop-color="#b4b1f5"/><stop offset="0.625" stop-color="#7774c9"/><stop offset="0.75" stop-color="#444078"/><stop offset="0.875" stop-color="#27284b"/><stop offset="1" stop-color="#8b87ff"/></linearGradient>
+      <linearGradient id="ribs" ><stop offset="0" stop-color="#8b87ff"/><stop offset="0.16666666666666666" stop-color="#dcdfff"/><stop offset="0.3333333333333333" stop-color="#f4f4ff"/><stop offset="0.5" stop-color="#cdcdff"/><stop offset="0.6666666666666666" stop-color="#9a96f6"/><stop offset="0.8333333333333334" stop-color="#555296"/><stop offset="1" stop-color="#a3a2eb"/></linearGradient>
+      <linearGradient id="wave" gradientUnits="userSpaceOnUse" y1="-154" y2="154" x2="0"><stop offset="0" stop-color="#5cffd9"/><stop offset="0.16666666666666666" stop-color="#f4f4ff"/><stop offset="0.3333333333333333" stop-color="#8b87ff"/><stop offset="0.5" stop-color="#6655ff"/><stop offset="0.6666666666666666" stop-color="#8b87ff"/><stop offset="0.8333333333333334" stop-color="#f4f4ff"/><stop offset="1" stop-color="#5cffd9"/></linearGradient>
+      <radialGradient id="depth"><stop stop-color="#4542a9"/><stop offset=".6" stop-color="#15142d"/><stop offset="1" stop-color="#070711"/></radialGradient>
+      <pattern id="mesh" patternUnits="userSpaceOnUse" width="9" height="8">
+        <path d="M0 0L9 8M9 0L0 8" stroke="#48457d" stroke-width="1.5"/>
+      </pattern>
+      <clipPath id="loop"><rect x="-32" y="270" width="370" height="180"/></clipPath>
+    </defs>
+    <rect width="1280" height="720" fill="url(#depth)"/>
+    <g transform="translate(640 336)" stroke-linecap="round">
+      <g fill="none" stroke="#8b87ff">
+        <circle r="238" opacity="0.33" stroke-width="2"/><circle r="260.9511740911526" opacity="0.272" stroke-width="2"/><circle r="288.5442154390459" opacity="0.21400000000000002" stroke-width="2"/><circle r="321.1532799516408" opacity="0.156" stroke-width="2"/><circle r="354.54081497184757" opacity="0.098" stroke-width="2"/>
+        <circle r="309" transform="rotate(0)" stroke-width="8" opacity=".48" stroke-dasharray="1 9.112"/>
+      </g>
+      <g transform="scale(-1 1)"><g transform="translate(202 0)">
+      <path d="M0 -57.46V57.46" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -92.57100000000001v1 M0 92.57100000000001v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(218 0)">
+      <path d="M0 -100.86427790401551V100.86427790401551" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -151.16677517042095v1 M0 151.16677517042095v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(234 0)">
+      <path d="M0 -141.49511907524285V141.49511907524285" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -206.01841075157787v1 M0 206.01841075157787v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(250 0)">
+      <path d="M0 -95.59501892405927V95.59501892405927" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -144.05327554748004v1 M0 144.05327554748004v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(266 0)">
+      <path d="M0 -37.890642259987104V37.890642259987104" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -66.15236705098259v1 M0 66.15236705098259v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(282 0)">
+      <path d="M0 -35.80596315714062V35.80596315714062" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -63.33805026213984v1 M0 63.33805026213984v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(298 0)">
+      <path d="M0 -53.254770380941196V53.254770380941196" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -86.89394001427061v1 M0 86.89394001427061v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(314 0)">
+      <path d="M0 -49.025287153441916V49.025287153441916" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -81.1841376571466v1 M0 81.1841376571466v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(330 0)">
+      <path d="M0 -28.290797999461184V28.290797999461184" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -53.1925772992726v1 M0 53.1925772992726v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(346 0)">
+      <path d="M0 -22.791708051702894V22.791708051702894" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -45.76880586979891v1 M0 45.76880586979891v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(362 0)">
+      <path d="M0 -46.687711355827446V46.687711355827446" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -78.02841033036705v1 M0 78.02841033036705v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(378 0)">
+      <path d="M0 -61.77955159913995V61.77955159913995" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -98.40239465883894v1 M0 98.40239465883894v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(394 0)">
+      <path d="M0 -40.99005414566569V40.99005414566569" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -70.33657309664869v1 M0 70.33657309664869v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(410 0)">
+      <path d="M0 -21.088395922142315V21.088395922142315" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -43.469334494892124v1 M0 43.469334494892124v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(426 0)">
+      <path d="M0 -31.851335344623998V31.851335344623998" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -57.9993027152424v1 M0 57.9993027152424v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(442 0)">
+      <path d="M0 -52.343082508209626V52.343082508209626" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -85.663161386083v1 M0 85.663161386083v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(458 0)">
+      <path d="M0 -52.6649705669866V52.6649705669866" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -86.09771026543191v1 M0 86.09771026543191v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(474 0)">
+      <path d="M0 -34.10024212080374V34.10024212080374" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -61.035326863085054v1 M0 61.035326863085054v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(490 0)">
+      <path d="M0 -46.26392824099112V46.26392824099112" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -77.45630312533802v1 M0 77.45630312533802v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(506 0)">
+      <path d="M0 -111.64048995813712V111.64048995813712" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -165.7146614434851v1 M0 165.7146614434851v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(522 0)">
+      <path d="M0 -143.09682441631583V143.09682441631583" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -208.18071296202638v1 M0 208.18071296202638v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(538 0)">
+      <path d="M0 -89.38584594172482V89.38584594172482" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -135.67089202132854v1 M0 135.67089202132854v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(554 0)">
+      <path d="M0 -59.104881949899394V59.104881949899394" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -94.79159063236419v1 M0 94.79159063236419v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(570 0)">
+      <path d="M0 -111.36896933982212V111.36896933982212" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -165.34810860875987v1 M0 165.34810860875987v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(586 0)">
+      <path d="M0 -135.70872647172894V135.70872647172894" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -198.20678073683408v1 M0 198.20678073683408v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(602 0)">
+      <path d="M0 -79.75167984349395V79.75167984349395" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -122.66476778871683v1 M0 122.66476778871683v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(618 0)">
+      <path d="M0 -32.19491250654755V32.19491250654755" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -58.463131883839196v1 M0 58.463131883839196v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(634 0)">
+      <path d="M0 -38.020519106483704V38.020519106483704" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -66.327700793753v1 M0 66.327700793753v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(650 0)">
+      <path d="M0 -53.35398393092809V53.35398393092809" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -87.02787830675292v1 M0 87.02787830675292v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g></g><g transform="scale(1 1)"><g transform="translate(202 0)">
+      <path d="M0 -87.74558950370115V87.74558950370115" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -133.45654582999657v1 M0 133.45654582999657v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(218 0)">
+      <path d="M0 -82.91066309603032V82.91066309603032" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -126.92939517964093v1 M0 126.92939517964093v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(234 0)">
+      <path d="M0 -41.4759611890875V41.4759611890875" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -70.99254760526813v1 M0 70.99254760526813v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(250 0)">
+      <path d="M0 -20.78969829654965V20.78969829654965" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -43.066092700342026v1 M0 43.066092700342026v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(266 0)">
+      <path d="M0 -34.36419037529168V34.36419037529168" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -61.39165700664377v1 M0 61.39165700664377v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(282 0)">
+      <path d="M0 -53.9993268128383V53.9993268128383" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -87.89909119733171v1 M0 87.89909119733171v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(298 0)">
+      <path d="M0 -46.83543084612552V46.83543084612552" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -78.22783164226945v1 M0 78.22783164226945v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(314 0)">
+      <path d="M0 -25.292936053388523V25.292936053388523" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -49.145463672074506v1 M0 49.145463672074506v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(330 0)">
+      <path d="M0 -31.00200195662449V31.00200195662449" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -56.85270264144307v1 M0 56.85270264144307v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(346 0)">
+      <path d="M0 -53.00522806874592V53.00522806874592" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -86.557057892807v1 M0 86.557057892807v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(362 0)">
+      <path d="M0 -49.72803252731124V49.72803252731124" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -82.13284391187018v1 M0 82.13284391187018v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(378 0)">
+      <path d="M0 -27.3636994677058V27.3636994677058" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -51.94099428140283v1 M0 51.94099428140283v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(394 0)">
+      <path d="M0 -22.95461203662018V22.95461203662018" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -45.98872624943725v1 M0 45.98872624943725v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(410 0)">
+      <path d="M0 -53.769692650104865V53.769692650104865" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -87.58908507764157v1 M0 87.58908507764157v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(426 0)">
+      <path d="M0 -88.87775157315868V88.87775157315868" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -134.98496462376423v1 M0 134.98496462376423v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(442 0)">
+      <path d="M0 -75.72419409537845V75.72419409537845" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -117.22766202876092v1 M0 117.22766202876092v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(458 0)">
+      <path d="M0 -48.527058051904696V48.527058051904696" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -80.51152837007135v1 M0 80.51152837007135v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(474 0)">
+      <path d="M0 -94.41093035930889V94.41093035930889" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -142.454755985067v1 M0 142.454755985067v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(490 0)">
+      <path d="M0 -162.33962447918944V162.33962447918944" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -234.15849304690576v1 M0 234.15849304690576v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(506 0)">
+      <path d="M0 -133.9503018716942V133.9503018716942" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -195.83290752678718v1 M0 195.83290752678718v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(522 0)">
+      <path d="M0 -60.1847877684387V60.1847877684387" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -96.24946348739225v1 M0 96.24946348739225v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(538 0)">
+      <path d="M0 -56.90850618238429V56.90850618238429" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -91.82648334621881v1 M0 91.82648334621881v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(554 0)">
+      <path d="M0 -88.15869638129551V88.15869638129551" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -134.01424011474896v1 M0 134.01424011474896v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(570 0)">
+      <path d="M0 -73.34583429992058V73.34583429992058" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -114.01687630489279v1 M0 114.01687630489279v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(586 0)">
+      <path d="M0 -33.93392372310563V33.93392372310563" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -60.8107970261926v1 M0 60.8107970261926v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(602 0)">
+      <path d="M0 -20.93630470535948V20.93630470535948" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -43.2640113522353v1 M0 43.2640113522353v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(618 0)">
+      <path d="M0 -38.87366700104668V38.87366700104668" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -67.47945045141302v1 M0 67.47945045141302v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(634 0)">
+      <path d="M0 -55.846126593511464V55.846126593511464" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -90.39227090124048v1 M0 90.39227090124048v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g><g transform="translate(650 0)">
+      <path d="M0 -43.00573963296998V43.00573963296998" stroke="url(#wave)" stroke-width="10"/>
+      <path d="M0 -73.05774850450948v1 M0 73.05774850450948v1" stroke="#8b87ff" opacity=".72" stroke-width="4"/>
+    </g></g>
+      <path fill="#f4f4ff" transform="translate(360 -222) scale(1.19)" d="M0 -26Q1 -1 18 0Q1 1 0 26Q-1 1 -18 0Q-1 -1 0 -26"/><path fill="#5cffd9" transform="translate(-428 238) scale(0.6660256704775572)" d="M0 -26Q1 -1 18 0Q1 1 0 26Q-1 1 -18 0Q-1 -1 0 -26"/><path fill="#f4f4ff" transform="translate(-301 -223) scale(0.5781518602804635)" d="M0 -26Q1 -1 18 0Q1 1 0 26Q-1 1 -18 0Q-1 -1 0 -26"/><path fill="#5cffd9" transform="translate(526 -245) scale(1.1752630060606353)" d="M0 -26Q1 -1 18 0Q1 1 0 26Q-1 1 -18 0Q-1 -1 0 -26"/><path fill="#f4f4ff" transform="translate(-541 -221) scale(0.766164987490813)" d="M0 -26Q1 -1 18 0Q1 1 0 26Q-1 1 -18 0Q-1 -1 0 -26"/><path fill="#5cffd9" transform="translate(405 221) scale(0.5095435342417125)" d="M0 -26Q1 -1 18 0Q1 1 0 26Q-1 1 -18 0Q-1 -1 0 -26"/>
+      <g transform="rotate(-12)">
+        <g fill="none">
+          <g ><path d="M0 245 C0 430 280 362 281 243 C282 155 143 224 220 315 S522 428 652 444" stroke="#070711" stroke-width="28"/>
+          <path d="M0 245 C0 430 280 362 281 243 C282 155 143 224 220 315 S522 428 652 444" stroke="#443f9b" stroke-width="18"/>
+          <path d="M0 245 C0 430 280 362 281 243 C282 155 143 224 220 315 S522 428 652 444" stroke="#8b87ff" stroke-width="5"/>
+          <path d="M0 245 C0 430 280 362 281 243 C282 155 143 224 220 315 S522 428 652 444" stroke="#5cffd9" stroke-width="8" stroke-dasharray="47 12 4 175" stroke-dashoffset="0"/></g><g clip-path="url(#loop)"><path d="M0 245 C0 430 280 362 281 243" stroke="#070711" stroke-width="28"/>
+          <path d="M0 245 C0 430 280 362 281 243" stroke="#443f9b" stroke-width="18"/>
+          <path d="M0 245 C0 430 280 362 281 243" stroke="#8b87ff" stroke-width="5"/>
+          <path d="M0 245 C0 430 280 362 281 243" stroke="#5cffd9" stroke-width="8" stroke-dasharray="47 12 4 175" stroke-dashoffset="0"/></g>
+        </g>
+        <rect x="-20" y="196" width="40" height="76" rx="8" fill="url(#metal)"/>
+        <rect x="-38.5" y="186" width="77" height="44" rx="9" fill="url(#ribs)"/>
+        <rect x="-26" y="229" width="52" height="6" rx="3" fill="#5cffd9"/><rect x="-24.5" y="239" width="49" height="6" rx="3" fill="#070711"/><rect x="-23" y="249" width="46" height="6" rx="3" fill="#070711"/><rect x="-21.5" y="259" width="43" height="6" rx="3" fill="#070711"/>
+        <g fill="none">
+          <path d="M-163 -23V64Q-163 198 -26 198H26Q163 198 163 64V-23" stroke="#070711" stroke-width="54"/><path d="M-163 -23V64Q-163 198 -26 198H26Q163 198 163 64V-23" stroke="#f4f4ff" stroke-width="44"/><path d="M-163 -23V64Q-163 198 -26 198H26Q163 198 163 64V-23" stroke="url(#metal)" stroke-width="34"/><path d="M-163 -23V64Q-163 198 -26 198H26Q163 198 163 64V-23" stroke="#35375f" stroke-width="17"/>
+        </g>
+        <rect x="-176" y="-42" width="352" height="60" rx="13" fill="url(#metal)"/>
+        <rect x="-141" y="-272" width="282" height="417" rx="100" fill="#070711"/>
+        <rect x="-136" y="-267" width="272" height="407" rx="96" fill="url(#ribs)"/>
+        <rect x="-132" y="-260" width="264" height="397" rx="93" fill="url(#metal)"/>
+        <g transform="translate(0 -63) scale(1 1)">
+          <rect x="-90" y="144" width="12" height="17.4" rx="6" fill="#070711"/><rect x="-69" y="144" width="12" height="28.6" rx="6" fill="#070711"/><rect x="-48" y="144" width="12" height="36.6" rx="6" fill="#070711"/><rect x="-27" y="144" width="12" height="41.4" rx="6" fill="#070711"/><rect x="-6" y="144" width="12" height="43" rx="6" fill="#070711"/><rect x="15" y="144" width="12" height="41.4" rx="6" fill="#070711"/><rect x="36" y="144" width="12" height="36.6" rx="6" fill="#070711"/><rect x="57" y="144" width="12" height="28.6" rx="6" fill="#070711"/><rect x="78" y="144" width="12" height="17.4" rx="6" fill="#070711"/>
+        </g><g transform="translate(0 -63) scale(1 -1)">
+          <rect x="-90" y="144" width="12" height="17.4" rx="6" fill="#070711"/><rect x="-69" y="144" width="12" height="28.6" rx="6" fill="#070711"/><rect x="-48" y="144" width="12" height="36.6" rx="6" fill="#070711"/><rect x="-27" y="144" width="12" height="41.4" rx="6" fill="#070711"/><rect x="-6" y="144" width="12" height="43" rx="6" fill="#070711"/><rect x="15" y="144" width="12" height="41.4" rx="6" fill="#070711"/><rect x="36" y="144" width="12" height="36.6" rx="6" fill="#070711"/><rect x="57" y="144" width="12" height="28.6" rx="6" fill="#070711"/><rect x="78" y="144" width="12" height="17.4" rx="6" fill="#070711"/>
+        </g>
+        <rect x="-129" y="-194" width="258" height="262" rx="42" fill="#070711"/>
+        <rect x="-129" y="-194" width="258" height="262" rx="42" fill="url(#mesh)"/>
+        <g transform="translate(0 -171)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g><g transform="translate(0 -142)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g><g transform="translate(0 -113)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g><g transform="translate(0 -84)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g><g transform="translate(0 -55)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g><g transform="translate(0 -26)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g><g transform="translate(0 3)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g><g transform="translate(0 32)">
+          <path d="M-131 -5Q0 3 131 -5V9Q0 21 -131 9Z" fill="#35325f"/>
+          <path d="M-131 -8Q0 0 131 -8V4Q0 16 -131 4Z" fill="url(#ribs)"/>
+          <path d="M-121 -6Q-75 -3 -20 -3" stroke="#f4f4ff" stroke-width="3"/>
+        </g>
+        <rect x="-20" y="-203" width="40" height="280" rx="15" fill="#070711"/>
+        <rect x="-15.5" y="-204" width="31" height="282" rx="13" fill="url(#ribs)"/>
+        <g transform="translate(0 -63)">
+          <circle r="49" fill="#070711" stroke="url(#metal)" stroke-width="8"/>
+          <circle r="37" fill="#172045" stroke="#5cffd9" stroke-width="3"/>
+          <path d="M-9 -12L-22 0L-9 12M9 -12L22 0L9 12" fill="none" stroke="#5cffd9" stroke-width="6" stroke-linejoin="round" opacity="1"/>
+        </g>
+        <g transform="translate(-163 -10)">
+          <circle r="34" fill="#070711"/>
+          <circle r="29" fill="url(#ribs)"/>
+          <circle r="21" fill="#282652"/>
+          <circle r="14" fill="url(#metal)"/>
+          <path d="M-7 6L7 -6" stroke="#070711" stroke-width="5"/>
+        </g><g transform="translate(163 -10)">
+          <circle r="34" fill="#070711"/>
+          <circle r="29" fill="url(#ribs)"/>
+          <circle r="21" fill="#282652"/>
+          <circle r="14" fill="url(#metal)"/>
+          <path d="M-7 6L7 -6" stroke="#070711" stroke-width="5"/>
+        </g>
+      </g>
+    </g>
+  </svg>

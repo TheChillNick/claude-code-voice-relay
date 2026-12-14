@@ -39,6 +39,14 @@ voice-relay is a voice agent that sits next to Claude Code. It hears you, sends 
 </tr>
 </table>
 
+<!-- project-media:start -->
+<p align="center">
+  <a href="assets/media/poster.png"><img src="assets/media/preview.webp" width="640" alt="A silver studio microphone sways against a violet waveform. Turquoise pulses travel along its looping cable."></a>
+  <br>
+  <a href="assets/media/loop.mp4">Watch the 6-second loop</a> &nbsp;·&nbsp; <a href="assets/media/fluid.svg">Animated background (SVG)</a> &nbsp;·&nbsp; <a href="assets/media">All media</a>
+</p>
+<!-- project-media:end -->
+
 ## Watch the demo
 
 Two real Claude Code sessions, driven by voice in one take: resume a research session, open a new project, ask one while the other builds, stop and redirect, hear the result, approve the commit.

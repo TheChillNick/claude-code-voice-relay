@@ -1,0 +1,18 @@
+{
+  "id": 12,
+  "name": "claude-code-voice-relay",
+  "visibility": "public",
+  "archived": false,
+  "title": "Voice Relay",
+  "category": "Voice",
+  "colors": [
+    "#070711",
+    "#8b87ff",
+    "#5cffd9",
+    "#f4f4ff"
+  ],
+  "en": "Give Claude Code spoken instructions and hear audio cues while you work.",
+  "cs": "Hlasové ovládání Claude Code se zvukovou odezvou.",
+  "alt_en": "A silver studio microphone sways against a violet waveform. Turquoise pulses travel along its looping cable.",
+  "alt_cs": "Před fialovou zvukovou vlnou se pohupuje stříbrný studiový mikrofon. Smyčkou kabelu probíhají tyrkysové záblesky."
+}
